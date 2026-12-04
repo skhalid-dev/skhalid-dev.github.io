@@ -1,41 +1,129 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Saifullah Javid — Electrical Engineer · Embedded, Energy & ML</title>
-<meta name="description" content="Portfolio of Saifullah Javid, Qatar University electrical engineering: on-device ML controllers, power systems, embedded firmware and signal processing.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saifullah Javid — Electrical Engineering Portfolio | Qatar University</title>
+  <meta name="description" content="Electrical Engineering portfolio of Saifullah Javid (Qatar University) — Embedded Systems, Power Distribution, Control Theory, and On-Device ML." />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-<div class="ambient" aria-hidden="true"></div>
-<header class="nav"><div class="wrap flex items-center justify-between">
-  <a href="#top" class="brand">Saifullah Javid</a>
-  <nav class="links" aria-label="Sections"><a href="#featured">Featured</a><a href="#projects">Projects</a><a href="#timeline">Timeline</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-</div></header>
-<main id="top">
-<section class="wrap hero">
-  <span class="badge"><i class="dot"></i>Open to graduate engineering roles</span>
-  <h1>Controllers that sense, decide, and move — verified on real hardware.</h1>
-  <p class="lead">Electrical engineering student at Qatar University. I build embedded and energy systems, from an on-device ML tilt controller to grid-connected power electronics, and I report what failed as plainly as what worked.</p>
-  <div class="cta"><a class="btn primary" href="#featured">See flagship project</a><a class="btn" href="mailto:saifykhalid231@gmail.com">Email me</a></div>
-  <dl class="metrics" id="metrics"></dl>
-</section>
-<section id="featured" class="wrap"><h2 class="sec">Featured case study</h2><div id="spotlight"></div></section>
-<section id="projects" class="wrap">
-  <div class="flex items-end justify-between flex-wrap gap-3"><h2 class="sec">All projects, ranked by engineering complexity</h2><div id="filters" class="filters" role="group" aria-label="Filter projects"></div></div>
-  <div id="grid" class="grid-cards"></div>
-</section>
-<section id="timeline" class="wrap"><h2 class="sec">Engineering timeline</h2><ol id="tl" class="tl"></ol></section>
-<section id="skills" class="wrap"><h2 class="sec">Skills, taken from the code and reports</h2><div id="skillgrid" class="skills"></div></section>
-</main>
-<footer id="contact" class="wrap foot"><p>Saifullah Javid · <a href="mailto:saifykhalid231@gmail.com">saifykhalid231@gmail.com</a></p><p class="muted">Reports, code and simulation files are available on request.</p></footer>
-<div id="scrim" class="scrim" hidden></div>
-<aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" tabindex="-1" hidden></aside>
-<script src="app.js"></script>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#">
+        <span class="brand-mark">SJ</span>
+        <span>Saifullah Javid</span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="#featured">Flagship</a>
+        <a href="#projects">Projects (13)</a>
+        <a href="#timeline">Timeline</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="badge">
+        <span class="dot" aria-hidden="true"></span>
+        <span>B.Sc. Electrical Engineering · Qatar University (Doha, Qatar)</span>
+      </div>
+
+      <h1>Controllers that sense, decide, and move — verified on real hardware.</h1>
+      <p class="lead">
+        Final-year Electrical Engineering student at <strong>Qatar University</strong>. I design, simulate, and build embedded control systems, power distribution networks, and on-device machine learning pipelines—reporting experimental tolerances and limitations as transparently as results.
+      </p>
+
+      <div class="cta">
+        <a class="btn primary" href="#featured">Explore Flagship Work</a>
+        <a class="btn" href="https://wa.me" target="_blank" rel="noopener noreferrer">
+          WhatsApp · +974 6675 3981
+        </a>
+        <a class="btn" href="https://github.com" target="_blank" rel="noopener noreferrer">
+          GitHub · @skhalid-dev
+        </a>
+        <button class="btn copy-btn" type="button" data-copy="saifykhalid231@gmail.com">
+          Copy Email
+        </button>
+      </div>
+
+      <dl class="metrics" id="metrics"></dl>
+    </section>
+
+    <section class="wrap" id="featured">
+      <div class="sec-head">
+        <span class="sec-kicker">01 / FLAGSHIP SENIOR DESIGN</span>
+        <h2>Featured Case Study</h2>
+      </div>
+      <div id="spotlight"></div>
+    </section>
+
+    <section class="wrap" id="projects">
+      <div class="sec-head row-between">
+        <div>
+          <span class="sec-kicker">02 / ENGINEERING ARCHIVE</span>
+          <h2>All Projects, Ranked by Complexity</h2>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects by domain"></div>
+      </div>
+      <p class="sub-hint">Click any card to inspect architecture, MATLAB/Simulink plots, schematics, and measured results—or click the top-right repository icon to open source files.</p>
+      <div class="grid-cards" id="grid"></div>
+    </section>
+
+    <section class="wrap" id="timeline">
+      <div class="sec-head">
+        <span class="sec-kicker">03 / CHRONOLOGY</span>
+        <h2>Engineering Timeline</h2>
+      </div>
+      <ol class="tl" id="tl"></ol>
+    </section>
+
+    <section class="wrap" id="skills">
+      <div class="sec-head">
+        <span class="sec-kicker">04 / TECHNICAL STACK</span>
+        <h2>Domain Skillset Matrix</h2>
+      </div>
+      <div class="skills" id="skillgrid"></div>
+    </section>
+  </main>
+
+  <footer class="foot wrap" id="contact">
+    <div class="contact-card">
+      <div>
+        <span class="sec-kicker">05 / DIRECT CONTACT</span>
+        <h2>Available for Graduate Engineering Roles &amp; Research</h2>
+        <p class="muted">
+          Saifullah Javid · Department of Electrical Engineering, Qatar University, Doha, Qatar.
+          Full MATLAB/Simulink models, PSCAD cases, VHDL testbenches, and lab reports available in my archive.
+        </p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn primary" href="mailto:saifykhalid231@gmail.com">saifykhalid231@gmail.com</a>
+        <a class="btn" href="https://wa.me" target="_blank" rel="noopener noreferrer">WhatsApp: +974 6675 3981</a>
+        <button class="btn copy-btn" type="button" data-copy="+974 6675 3981">Copy Phone</button>
+        <a class="btn" href="https://github.com" target="_blank" rel="noopener noreferrer">https://github.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" tabindex="-1" hidden></aside>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Enlarged technical diagram">
+    <button class="x lb-close" id="lb-close" aria-label="Close image">✕</button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="" />
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>
