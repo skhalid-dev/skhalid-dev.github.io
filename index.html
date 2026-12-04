@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saifullah Javid — Electrical Engineer · Embedded, Energy & ML</title>
+<meta name="description" content="Portfolio of Saifullah Javid, Qatar University electrical engineering: on-device ML controllers, power systems, embedded firmware and signal processing.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"></div>
+<header class="nav"><div class="wrap flex items-center justify-between">
+  <a href="#top" class="brand">Saifullah Javid</a>
+  <nav class="links" aria-label="Sections"><a href="#featured">Featured</a><a href="#projects">Projects</a><a href="#timeline">Timeline</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="top">
+<section class="wrap hero">
+  <span class="badge"><i class="dot"></i>Open to graduate engineering roles</span>
+  <h1>Controllers that sense, decide, and move — verified on real hardware.</h1>
+  <p class="lead">Electrical engineering student at Qatar University. I build embedded and energy systems, from an on-device ML tilt controller to grid-connected power electronics, and I report what failed as plainly as what worked.</p>
+  <div class="cta"><a class="btn primary" href="#featured">See flagship project</a><a class="btn" href="mailto:saifykhalid231@gmail.com">Email me</a></div>
+  <dl class="metrics" id="metrics"></dl>
+</section>
+<section id="featured" class="wrap"><h2 class="sec">Featured case study</h2><div id="spotlight"></div></section>
+<section id="projects" class="wrap">
+  <div class="flex items-end justify-between flex-wrap gap-3"><h2 class="sec">All projects, ranked by engineering complexity</h2><div id="filters" class="filters" role="group" aria-label="Filter projects"></div></div>
+  <div id="grid" class="grid-cards"></div>
+</section>
+<section id="timeline" class="wrap"><h2 class="sec">Engineering timeline</h2><ol id="tl" class="tl"></ol></section>
+<section id="skills" class="wrap"><h2 class="sec">Skills, taken from the code and reports</h2><div id="skillgrid" class="skills"></div></section>
+</main>
+<footer id="contact" class="wrap foot"><p>Saifullah Javid · <a href="mailto:saifykhalid231@gmail.com">saifykhalid231@gmail.com</a></p><p class="muted">Reports, code and simulation files are available on request.</p></footer>
+<div id="scrim" class="scrim" hidden></div>
+<aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" tabindex="-1" hidden></aside>
+<script src="app.js"></script>
+</body>
+</html>
